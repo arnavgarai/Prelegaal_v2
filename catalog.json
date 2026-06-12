@@ -1,0 +1,66 @@
+{
+  "source": "https://github.com/CommonPaper",
+  "license": "CC BY 4.0",
+  "templates": [
+    {
+      "name": "Mutual Non-Disclosure Agreement",
+      "description": "Standard mutual NDA allowing each party to disclose confidential information in connection with a defined purpose. Standard Terms designed to be paired with the Mutual NDA Cover Page.",
+      "filename": "Mutual-NDA.md"
+    },
+    {
+      "name": "Mutual Non-Disclosure Agreement Cover Page",
+      "description": "Cover page for the Mutual NDA Standard Terms, where parties fill in the purpose, effective date, term, governing law, jurisdiction, modifications, and signatures.",
+      "filename": "Mutual-NDA-coverpage.md"
+    },
+    {
+      "name": "Cloud Service Agreement",
+      "description": "Common Paper standard Cloud Service Agreement covering subscriptions to cloud software products, including use rights, payment, warranties, liability, and termination.",
+      "filename": "CSA.md"
+    },
+    {
+      "name": "Design Partner Agreement",
+      "description": "Common Paper standard Design Partner Agreement for early-stage collaborations where a customer trials pre-release products and provides feedback.",
+      "filename": "design-partner-agreement.md"
+    },
+    {
+      "name": "Service Level Agreement",
+      "description": "Common Paper standard Service Level Agreement defining uptime commitments, service credits, and support terms for cloud services.",
+      "filename": "sla.md"
+    },
+    {
+      "name": "Professional Services Agreement",
+      "description": "Common Paper standard Professional Services Agreement for consulting and services engagements, covering statements of work, fees, IP ownership, and liability.",
+      "filename": "psa.md"
+    },
+    {
+      "name": "Data Processing Agreement",
+      "description": "Common Paper standard Data Processing Agreement governing the processing of personal data, including processor obligations, security, subprocessors, and transfers.",
+      "filename": "DPA.md"
+    },
+    {
+      "name": "Software License Agreement",
+      "description": "Common Paper standard Software License Agreement for licensing on-premise or downloadable software, covering license grants, restrictions, fees, and warranties.",
+      "filename": "Software-License-Agreement.md"
+    },
+    {
+      "name": "Partnership Agreement",
+      "description": "Common Paper standard Partnership Agreement for reseller and referral partnerships, covering partner obligations, revenue sharing, and brand usage.",
+      "filename": "Partnership-Agreement.md"
+    },
+    {
+      "name": "Pilot Agreement",
+      "description": "Common Paper standard Pilot Agreement for time-boxed product evaluations, covering pilot scope, duration, fees, and conversion to a full subscription.",
+      "filename": "Pilot-Agreement.md"
+    },
+    {
+      "name": "Business Associate Agreement",
+      "description": "Common Paper standard Business Associate Agreement for HIPAA compliance, governing the use and disclosure of protected health information.",
+      "filename": "BAA.md"
+    },
+    {
+      "name": "AI Addendum",
+      "description": "Common Paper standard AI Addendum covering AI-specific terms such as training data usage, model outputs, and AI feature provisions.",
+      "filename": "AI-Addendum.md"
+    }
+  ]
+}
