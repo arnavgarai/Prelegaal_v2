@@ -1,0 +1,14 @@
+All documents in this directory are legal agreement templates created by
+Common Paper (https://commonpaper.com) and retrieved from the CommonPaper
+GitHub organization (https://github.com/CommonPaper).
+
+They are free to use under the Creative Commons Attribution 4.0
+International (CC BY 4.0) license:
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Common Paper (https://commonpaper.com)
+
+Modifications: files are unmodified copies of the upstream templates as of
+2026-06-13. Any documents generated from these templates by the Prelegal_v2
+application are derivative works and are also subject to CC BY 4.0
+attribution requirements.
